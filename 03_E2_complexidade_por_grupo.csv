@@ -1,0 +1,7 @@
+grupo,complexidade,valor_R$,procedimentos,custo_medio_R$,mediana_custo_unit_R$,pct_valor_no_grupo,pct_proc_no_grupo
+Privado,Alta,2879891.44,602.0,4783.87,4701.84,60.37,36.05
+Privado,Média,1890133.22,1068.0,1769.79,992.45,39.63,63.95
+Público,Alta,77449736.34,9250.0,8372.94,5233.8,39.97,10.55
+Público,Média,116297215.2,78393.0,1483.52,726.05,60.03,89.45
+Sem fins lucrativos,Alta,52014373.25,8228.0,6321.63,4293.61,58.71,24.23
+Sem fins lucrativos,Média,36585246.86,25726.0,1422.11,742.57,41.29,75.77

@@ -1,0 +1,4 @@
+escala,assimetria,curtose,mediana,media,shapiro_p_amostra5000_ln
+Custo unitário (R$),6.72,69.602,982.86,2914.488,
+ln(custo unitário),0.317,-0.046,6.89,7.028,0.0
+z-score de ln(custo unitário),0.317,-0.046,-0.104,-0.0,

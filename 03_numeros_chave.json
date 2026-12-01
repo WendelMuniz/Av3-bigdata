@@ -1,0 +1,147 @@
+{
+  "registros": 51772,
+  "valor_total": 287116596.31,
+  "qtd_total": 123267.0,
+  "hospitais": 44,
+  "municipios_origem": 638,
+  "procedimentos_distintos": 1169,
+  "custo_medio_geral": 2329.2251479309143,
+  "pct_valor_publico": 67.48023417316193,
+  "pct_valor_conveniado": 32.519765826838075,
+  "pct_qtd_publico": 71.10013223328222,
+  "hhi_hospitais": 804.3897366814366,
+  "top5_pct_valor": 53.72998930491535,
+  "top10_pct_valor": 75.64605065375505,
+  "E2_chi2_grupo_cx": {
+    "chi2": 2048.425575271373,
+    "p": 0.0,
+    "dof": 2,
+    "cramer_v": 0.1989127508613127
+  },
+  "pct_valor_alta": 46.094166178784064,
+  "pct_proc_alta": 14.667348114256045,
+  "custo_medio_alta": 7319.911561393806,
+  "custo_medio_media": 1471.404216110356,
+  "E2_kruskal": [
+    {
+      "complexidade": "Média",
+      "H": 55.08639640272706,
+      "p": 1.0917947639575662e-12,
+      "mediana_Público": 726.0528563993907,
+      "mediana_Sem fins lucrativos": 742.5699999999999,
+      "mediana_Privado": 992.4500000000004
+    },
+    {
+      "complexidade": "Alta",
+      "H": 93.59747923138639,
+      "p": 4.7376789234667884e-21,
+      "mediana_Público": 5233.805000000003,
+      "mediana_Sem fins lucrativos": 4293.609999999999,
+      "mediana_Privado": 4701.84
+    }
+  ],
+  "E3_chi2_grupo_origem": {
+    "chi2": 319.9538874561156,
+    "p": 5.366112642136063e-68,
+    "dof": 4,
+    "cramer_v": 0.05558802274394088
+  },
+  "E3_chi2_cx_naoresidente": {
+    "chi2": 247.9613455429037,
+    "p": 7.225898862324542e-56,
+    "dof": 1,
+    "cramer_v": 0.06920612310159292
+  },
+  "pct_valor_Outra UF": 0.5478865799528884,
+  "pct_valor_Outro município da BA": 49.8032561710957,
+  "pct_valor_Salvador": 49.64885724895142,
+  "pct_valor_nao_residente": 50.35114275104858,
+  "pct_proc_nao_residente": 38.86766125564831,
+  "valor_nao_residente": 144566487.26999998,
+  "top10_origem_pct_valor": 12.930220491300446,
+  "E3_mannwhitney": [
+    {
+      "complexidade": "Média",
+      "n_nao_res": 30954,
+      "n_res": 10155,
+      "mediana_nao_res": 732.7749999829415,
+      "mediana_res": 724.3033333333331,
+      "razao_medianas": 1.011696296647733,
+      "U": 155571514.5,
+      "p": 0.12371834295195971,
+      "rank_biserial": -0.010163716513062804
+    },
+    {
+      "complexidade": "Alta",
+      "n_nao_res": 8800,
+      "n_res": 1863,
+      "mediana_nao_res": 4757.800000000004,
+      "mediana_res": 4613.49,
+      "razao_medianas": 1.031280007109586,
+      "U": 8772086.5,
+      "p": 1.9088562685822397e-06,
+      "rank_biserial": 0.07013205728785432
+    }
+  ],
+  "decomposicao": {
+    "custo_nr": 3017.3965742731316,
+    "custo_r": 1891.6889038696322,
+    "dif": 1125.7076704034994,
+    "composicao": 531.099515691552,
+    "preco": 594.6081547119472,
+    "pct_comp": 47.17916823833885,
+    "pct_preco": 52.82083176166113,
+    "pct_alta_nr": 21.327043893886582,
+    "pct_alta_r": 10.433144009766973
+  },
+  "valor_nr_alta": 83141614.69,
+  "pct_valor_nr_alta_sobre_nr": 57.510987684663284,
+  "pct_valor_alta_nao_residente": 62.822352386908186,
+  "regressao": {
+    "R2_M1": 0.2963606290098335,
+    "R2_M2_within": 0.09542272078420022,
+    "n": 51772,
+    "clusters": 44
+  },
+  "efeito_nr_media_pct": -2.620338827831181,
+  "efeito_nr_alta_pct": 11.625293327481344,
+  "efeito_nr_alta_p": 0.12410756989120952,
+  "efeito_alta_pct": 338.0268834490146,
+  "M2_efeitos_nr": {
+    "media_pct": -9.64823352490357,
+    "media_p": 0.004077483958853967,
+    "alta_pct": 32.93314330564891,
+    "alta_p": 0.0003741753915751378,
+    "alta_ic_inf": 13.637250246424326,
+    "alta_ic_sup": 55.505527903921006
+  },
+  "M3_efeitos_nr": {
+    "media_pct": -10.994491452996025,
+    "media_p": 6.597377823094889e-08,
+    "alta_pct": 32.312659417098175,
+    "alta_p": 0.00012545268687036426,
+    "alta_ic_inf": 14.671802061541328,
+    "alta_ic_sup": 52.667347397485486
+  },
+  "M3_n_params": 46,
+  "M3_sem_genericos": {
+    "media_pct": -5.71263826447197,
+    "media_p": 0.00048363975519679747,
+    "alta_pct": 3.6407600311805677,
+    "alta_p": 0.07062101812916621,
+    "alta_ic_inf": -0.3003893215536402,
+    "alta_ic_sup": 7.737703956379605,
+    "linhas_excluidas": 4083,
+    "pct_valor_excluido": 25.310573186628762
+  },
+  "M3_so_genericos": {
+    "media_pct": -47.29811258784651,
+    "media_p": 3.8344008115555985e-07,
+    "alta_pct": 29.25082876189431,
+    "alta_p": 0.005744368257361465,
+    "alta_ic_inf": 7.735194492092967,
+    "alta_ic_sup": 55.06331811432907
+  },
+  "pct_nr_mensal_min": 48.489324346772186,
+  "pct_nr_mensal_max": 51.63387169118413
+}

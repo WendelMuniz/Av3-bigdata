@@ -1,0 +1,4 @@
+grupo,hospitais,linhas,procedimentos,valor_R$,pct_procedimentos,pct_valor,custo_medio_R$,mediana_custo_unit_R$
+Público,24.0,35663.0,87643.0,193746951.54,71.1,67.48,2210.64,884.16
+Sem fins lucrativos,10.0,15532.0,33954.0,88599620.11,27.55,30.86,2609.4,1149.33
+Privado,10.0,577.0,1670.0,4770024.66,1.35,1.66,2856.3,4183.12

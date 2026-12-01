@@ -1,0 +1,9 @@
+problema,registros,pct
+Complexidade com acento corrompido ('M dia'),4513193,81.208
+CNPJ ausente,1277682,22.99
+VALOR igual a zero,15005,0.27
+VALOR negativo,0,0.0
+QUANTIDADE <= 0,0,0.0
+Código IBGE do paciente inválido (UF),0,0.0
+Valor unitário > R$ 100 mil por procedimento,1820,0.033
+"Duplicatas pela chave (mês, CNES, município paciente, financ., procedimento, complex.)",0,0.0

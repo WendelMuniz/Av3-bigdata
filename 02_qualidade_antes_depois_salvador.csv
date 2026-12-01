@@ -1,0 +1,7 @@
+etapa,registros
+"Recorte Salvador, jan-jun/2024 (bruto)",51775
+Remoção de registros com VALOR = 0,-3
+Base analítica,51772
+Complexidade 'M dia' corrigida (padronização pelo código),34552
+CNPJ ausente (mantido; chave de análise = CNES),10889
+Outliers sinalizados por IQR (mantidos),1141

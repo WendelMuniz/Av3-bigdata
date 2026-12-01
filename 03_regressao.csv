@@ -1,0 +1,40 @@
+,modelo,coef,ep_cluster,p,ic95_inf,ic95_sup,efeito_pct
+const,M1 – completo,6.6942,0.0894,0.0,6.5189,6.8695,80670.7885
+alta_complexidade,M1 – completo,1.4771,0.1175,0.0,1.2467,1.7075,338.0269
+nao_residente,M1 – completo,-0.0266,0.084,0.7519,-0.1912,0.1381,-2.6203
+alta_x_nao_residente,M1 – completo,0.1365,0.0964,0.1569,-0.0525,0.3256,14.629
+sem_fins_lucrativos,M1 – completo,-0.0301,0.1461,0.837,-0.3165,0.2563,-2.9615
+privado,M1 – completo,0.0749,0.221,0.7348,-0.3583,0.5081,7.7754
+faec,M1 – completo,0.9003,0.2087,0.0,0.4912,1.3094,146.0332
+nao_residente,M2 – efeitos fixos de procedimento,-0.1015,0.0353,0.0041,-0.1707,-0.0322,-9.6482
+alta_x_nao_residente,M2 – efeitos fixos de procedimento,0.3861,0.0915,0.0,0.2069,0.5654,47.1284
+sem_fins_lucrativos,M2 – efeitos fixos de procedimento,-0.0821,0.0899,0.3613,-0.2583,0.0941,-7.8786
+privado,M2 – efeitos fixos de procedimento,-0.2419,0.1011,0.0167,-0.44,-0.0438,-21.4864
+faec,M2 – efeitos fixos de procedimento,1.5788,0.1708,0.0,1.2441,1.9135,384.8979
+nao_residente,M3 – efeitos fixos de procedimento e de hospital,-0.1165,0.0216,0.0,-0.1587,-0.0742,-10.9945
+alta_x_nao_residente,M3 – efeitos fixos de procedimento e de hospital,0.3965,0.0864,0.0,0.2272,0.5658,48.6567
+faec,M3 – efeitos fixos de procedimento e de hospital,1.6076,0.1821,0.0,1.2507,1.9645,399.0722
+const,S1 – sem 2 hospitais com natureza duvidosa,6.7223,0.0898,0.0,6.5462,6.8983,82968.8568
+alta_complexidade,S1 – sem 2 hospitais com natureza duvidosa,1.4561,0.1157,0.0,1.2293,1.6829,328.9068
+nao_residente,S1 – sem 2 hospitais com natureza duvidosa,-0.0415,0.0862,0.6305,-0.2105,0.1275,-4.0628
+alta_x_nao_residente,S1 – sem 2 hospitais com natureza duvidosa,0.1514,0.098,0.1224,-0.0407,0.3434,16.3412
+sem_fins_lucrativos,S1 – sem 2 hospitais com natureza duvidosa,-0.0432,0.1484,0.7711,-0.3341,0.2478,-4.227
+privado,S1 – sem 2 hospitais com natureza duvidosa,0.065,0.2213,0.7691,-0.3688,0.4988,6.7134
+faec,S1 – sem 2 hospitais com natureza duvidosa,0.896,0.2109,0.0,0.4826,1.3093,144.9737
+const,S2 – custo winsorizado 1%/99%,6.6949,0.0893,0.0,6.5198,6.8699,80725.5482
+alta_complexidade,S2 – custo winsorizado 1%/99%,1.4744,0.1159,0.0,1.2472,1.7017,336.8558
+nao_residente,S2 – custo winsorizado 1%/99%,-0.0253,0.0838,0.7625,-0.1895,0.1389,-2.5004
+alta_x_nao_residente,S2 – custo winsorizado 1%/99%,0.1309,0.0966,0.1755,-0.0585,0.3203,13.9878
+sem_fins_lucrativos,S2 – custo winsorizado 1%/99%,-0.0305,0.1455,0.834,-0.3156,0.2546,-3.0033
+privado,S2 – custo winsorizado 1%/99%,0.0937,0.2119,0.6583,-0.3215,0.5089,9.8234
+faec,S2 – custo winsorizado 1%/99%,0.8162,0.2029,0.0001,0.4185,1.2139,126.1953
+const,S3 – sem outliers IQR,6.6652,0.0817,0.0,6.505,6.8253,78358.5849
+alta_complexidade,S3 – sem outliers IQR,1.5236,0.1135,0.0,1.301,1.7461,358.856
+nao_residente,S3 – sem outliers IQR,-0.0254,0.0745,0.7338,-0.1714,0.1207,-2.5032
+alta_x_nao_residente,S3 – sem outliers IQR,0.1261,0.0866,0.1453,-0.0436,0.2959,13.4449
+sem_fins_lucrativos,S3 – sem outliers IQR,-0.0177,0.132,0.8935,-0.2764,0.2411,-1.7522
+privado,S3 – sem outliers IQR,0.0833,0.2183,0.7027,-0.3445,0.5112,8.6894
+faec,S3 – sem outliers IQR,0.8787,0.2214,0.0001,0.4447,1.3127,140.7691
+nao_residente,S4 – M3 sem procedimentos genéricos (cirurgias múltiplas/sequenciais),-0.0588,0.0169,0.0005,-0.0919,-0.0258,-5.7126
+alta_x_nao_residente,S4 – M3 sem procedimentos genéricos (cirurgias múltiplas/sequenciais),0.0946,0.0252,0.0002,0.0451,0.1441,9.9201
+faec,S4 – M3 sem procedimentos genéricos (cirurgias múltiplas/sequenciais),0.9216,0.1288,0.0,0.669,1.1741,151.3199
